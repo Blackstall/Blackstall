@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2800&pause=1200&color=EF4444&center=true&vCenter=true&width=520&lines=Farris+Nasarudin;I+just+build.;Building+open+finance+infrastructure;AI+agents+%C2%B7+RegTech+%C2%B7+Web3" alt="I just build." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2800&pause=1200&color=EF4444&center=true&vCenter=true&width=520&lines=Farris+Nasarudin;I+just+build.;Building+open+finance+infrastructure;Applied+AI+%C2%B7+RAG+%C2%B7+Agents+%C2%B7+RegTech" alt="I just build." />
 
 <br/>
 
+<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" />
+<img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688" />
 <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6" />
 <img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
@@ -26,12 +28,22 @@
 ### ⚔️ What I'm building
 
 <a href="https://github.com/Blackstall/Tadpools"><img src="https://img.shields.io/badge/🐸_Tadpools-multi--agent_fraud_detection-EF4444?style=for-the-badge&labelColor=0D1117" /></a>
-<a href="https://blackstall.github.io/Tadpools/"><img src="https://img.shields.io/badge/🌊_Live_demo-watch_the_swarm-14B8A6?style=for-the-badge&labelColor=0D1117" /></a>
+<a href="https://blackstall.github.io/Tadpools/"><img src="https://img.shields.io/badge/🌊_Simulated_demo-watch_the_swarm-14B8A6?style=for-the-badge&labelColor=0D1117" /></a>
 <a href="https://github.com/Blackstall/PersonalSwap"><img src="https://img.shields.io/badge/⛓️_PersonalSwap-crypto_swap_on_Polygon-8B5CF6?style=for-the-badge&labelColor=0D1117" /></a>
 
-🐸 **[Tadpools](https://github.com/Blackstall/Tadpools)** — local-first, explainable multi-agent fraud detection & KYC investigation.
-Ten AI agents that analyse, debate and decide — fully offline with Ollama.
-**[Watch the swarm run →](https://blackstall.github.io/Tadpools/)**
+**AI projects for banking operations** — independent proofs of concept on synthetic data.
+[Case studies and demos →](https://blackstall.github.io/ai-engineering-portfolio/)
+
+| Project | What it does | Main stack |
+|---|---|---|
+| [BankAssist](https://github.com/Blackstall/bankassist-ai) | Answers policy questions with citations, or declines (RAG) | Python · FastAPI · React |
+| [FraudSense](https://github.com/Blackstall/fraudsense-ai) | Scores payment risk and explains each score | XGBoost · MLflow · FastAPI |
+| [AgentBank](https://github.com/Blackstall/agentbank-ai) | Agents gather evidence, then stop for human approval | LangGraph · FastAPI · React |
+| [BankDoc](https://github.com/Blackstall/bankdoc-ai) | Extracts and checks data from banking PDFs | OCR · Docling · FastAPI |
+| [BankQuery](https://github.com/Blackstall/bankquery-ai) | Turns questions into validated, read-only SQL | LangChain · sqlglot · React |
+
+🐸 **[Tadpools](https://github.com/Blackstall/Tadpools)** — open-source prototype of a multi-agent KYC review, using local models through Ollama.
+[Watch the simulated demo →](https://blackstall.github.io/Tadpools/)
 
 </div>
 
